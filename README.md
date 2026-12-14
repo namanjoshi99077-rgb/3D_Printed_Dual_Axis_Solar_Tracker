@@ -2,9 +2,6 @@
 An Arduino-based dual-axis solar tracking system using LDR sensors, servo motors, and a 3D-printed mechanical structure to automatically orient a solar panel toward brighter light.
 This is the most important file. It explains the project to anyone visiting your GitHub page.
 :::writing{variant="document" id="72419"}
-# 3D Printed Dual Axis Solar Tracker
-
-An Arduino-based solar tracking system that automatically adjusts its orientation according to the direction of brighter sunlight using LDR sensors and servo motors.
 
 ## Project Overview
 
